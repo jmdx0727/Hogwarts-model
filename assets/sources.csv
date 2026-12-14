@@ -1,0 +1,20 @@
+id,来源,链接,版本,角度,对应建筑,比例证据,位置证据,可信度及使用限制,授权情况
+P1,Warner Bros / Gary Tomkins 第六部实体模型 O-A 总平面图 经 Hogwarts 4D 收录,https://hogwarts4d.home.blog/wp-content/uploads/2021/08/6-hbp-plans-11-2.jpg,HBP 2009,正射平面北朝上,全校与船屋及木桥,图示英尺标尺与模型标高,两个半岛与三桥及各组建筑,A 主控制图 书页接缝及扫描变形会造成偏差,未取得再分发许可 仅链接
+P2,第六部天文塔 Detail 1 图纸 经 Hogwarts 4D 收录,https://hogwarts4d.home.blog/wp-content/uploads/2021/08/6-hbp-plans-8-astronomy-tower-1.jpg,HBP 2009,前后左右立面和四组截面,天文塔,最高锥顶区约109英尺4英寸及图上相对高度,D形塔身偏心观测台及小塔,A 以图纸造型为主 细节可能与实拍有异,未取得再分发许可 仅链接
+WB,Warner Bros Studio Tour London Art Department,https://www.wbstudiotour.co.uk/the-experience/explore-the-tour/art-department/,系列实体模型,展览与制作介绍,全城,未据此定尺,模型与视效合成,A 来源与工艺 背景用途,官网图文未获再分发许可
+H1,Joe Cardello Blueprint Appreciation Post,https://hogwarts4d.home.blog/2021/08/23/blueprint-appreciation-post/,含 HBP 及早稿和 DH,俯视图对照,全城,P1 书页中缝依据,区分定稿和旧黑魔法防御塔,B 仅使用 HBP 定稿,未取得图文再分发许可
+H2,Joe Cardello Starting the Astronomy Tower,https://hogwarts4d.home.blog/2021/09/06/starting-the-astronomy-tower/,HBP,庭院和背面,天文塔,1比24与1比10模型及实景差异,在旧暗塔位置加建,B 不把不同尺寸实景强拼,未取得再分发许可
+H3,Joe Cardello Quad Interior Fixes and Starting HBP,https://hogwarts4d.home.blog/2021/08/28/quad-interior-fixes-starting-half-blood-prince/,HBP 相对 OOTP,内院和斜俯视,主院和中央塔,HBP 杜伦中央塔相对调低且中段三排小窗,楼梯塔附近折墙,B 对内院缺乏连续视角,未取得再分发许可
+H4,Joe Cardello 天文塔阶段图,https://hogwarts4d.home.blog/wp-content/uploads/2021/09/556-astro-tower-wip-in-situ.png,HBP 研究过程,北楼斜俯视,杜伦楼群与双塔及温室,檐线相对高度,东侧温室邻接关系,B 天文塔尚未完成 只用于北翼体量,未取得再分发许可
+H5,Joe Cardello 温室变迁,https://hogwarts4d.home.blog/2020/08/29/what-was-there-before-the-hogwarts-greenhouses/,COS 到 HBP,侧面,温室及北侧城墙,无测量,沿北翼边界,B 位置以 P1 为准,未取得再分发许可
+PHOTO-A,A Day Magazine 2012 年实体模型展览照片 AP,https://www.adaymag.com/2012/03/07/incredibly-detailed-model-hogwarts-castle-used-harry-potter-film-revealed-time.html,展览版 年份不等于电影版,东南偏东湖侧,主塔与大礼堂和高架桥,主塔屋顶高度与直径目测,主院拱洞及两翼次序,B 仅校验与 P1 相符轮廓,照片权利保留 仅链接
+PHOTO-B,Traveling Tanna 伦敦实体模型现场照片 IMG_3239,https://images.squarespace-cdn.com/content/v1/5bb2b7b6b2cf797c108182c2/1707970363303-QGENCO5Y7MNQRFG4H5LZ/IMG_3239.JPG,展览版未能独立确认修订时间,湖侧正面,主塔与天文塔和双塔及桥,15点手工标定见 registration.json,摄影透视投影,B 仅校验已被 P1 支持的建筑,仅链接与测量数据 未获得照片再分发许可
+PHOTO-C,Tripadvisor Leavesden 游客模型照片,https://media-cdn.tripadvisor.com/media/photo-s/24/fb/31/2c/hogwarts-school-so-beautiful.jpg,展览版,较高的湖侧斜视,船屋折返台阶与礼堂,无绝对尺度,石阶折线与坡岸,B 以 P1 的走向为主,照片未获再分发许可
+PHOTO-D,detik 公开模型照片,https://awsimages.detik.net.id/community/media/visual/2016/07/10/0d4295b5-5367-4c0b-bc60-a3d6252bd13d.jpg?w=1199,展览版,湖侧近正面,礼堂及塔门与钟塔群,仅相对比较,桥孔及塔楼遮挡,B 不以展览照覆盖电影平面,未取得照片再分发许可
+FILM1,にこたろう読書室 2024-03-17 第六部逐镜讨论,https://nikotaronichijo.hatenablog.com/entry/2024/03/17/065440,HBP 2009,逆光的多塔远景与观测平台近景,天文塔和大理石楼梯塔,剪影和檐口关系,观测廊位于楼梯塔前景,B 公开转引电影帧 无摄影数据,电影画面权利保留 未打包
+FILM2,第六部塔群远景 帧 004752,https://cdn-ak.f.st-hatena.com/images/fotolife/n/nikotaronichijo/20240316/20240316004752.jpg,HBP 2009,北偏西看塔群,天文塔与后方楼梯塔,只观察局部轮廓,左侧观测廊与右后楼梯塔,B 方向推定 未取得完整逐帧素材,未取得再分发许可
+FILM3,第六部观测廊细节 帧 004506,https://cdn-ak.f.st-hatena.com/images/fotolife/n/nikotaronichijo/20240316/20240316004506.jpg,HBP 2009,观测廊侧面近景,天文塔,栏杆及拱和金属构件,沿突出圆廊,B 用来辅助判断构造,电影画面仅链接
+VFX,fxguide David Vickery 谈 DNeg 数字霍格沃茨,https://www.fxguide.com/fxfeatured/dnegs-gringotts-dragon-and-digi-hogwarts/,DH2 并回溯 HBP 制作交接,制作访谈,实体与数字全校,不用于测量,不取后期布局,A 工艺与版本界限 位置权重为零,未取得再分发许可
+G1,Smarthistory Amiens Cathedral,https://smarthistory.org/amiens/,中世纪建筑原型,立面与构造,扶壁和尖拱,只借鉴结构,不决定校区位置,A 建筑语汇参考 对电影无定位权重,未复制图片或正文
+G2,Smarthistory Gothic architecture,https://smarthistory.org/gothic-architecture-an-introduction/,中世纪建筑原型,建筑史,尖拱与骨架,无直接换算,无,A 只作构造参考,仅链接
+H6,Hogwarts 4D 版本索引,https://hogwarts4d.home.blog/tag/half-blood-prince/,HBP,多角度及图纸,天文塔与船屋台阶,说明不同版本的图纸与摄影测量存在差异,不补用 DH 图纸,B 用于处理矛盾,仅链接

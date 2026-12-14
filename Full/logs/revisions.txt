@@ -1,0 +1,9 @@
+0512b5739dcdec5084d2c1dc02d40f6f2f4c6523 Retain the UHD and detail plates and correct the landing turns and rock intrusion
+fae346b0ddf6900c063bad925743f7090f9bd672 Audit master libraries and preserve non-destructive R16 secondary UV edition
+407f234c4f247fbe48dff8f3f318494c4c87061d R16 | Five seasonal exposures, shoreline corrections and appendable asset libraries
+c128a9dba10c73d5756c198ee9dee2f8bf673293 R15 | Survey 28 zones, recover blocked angles, carve fountain and improve seating
+b132ab0ebc5ce128a028aae45e101031a0932575 R14 | Terrain driven crags, planted scree and continuous mountain backdrop
+5ab5f8d734a8dc64f1b2fc6c0af867f95a82e099 R13 | Trussed crossing, masonry arcades, landing, owlery and fernery
+af09e0fac63691178a806725d3771fd72b7a6461 R12 | Rebuild clock west front, hospital quadrangle and training ranges
+501f0e05afdcfe06166c11cffccefdf9c7a97d09 R11 | Observatory return tracery, bell chambers and central ranges
+12cf347564a4e1ed54f66efc835ec281aab63931 Publish reviewed QHD Cycles plates, matched R5 control and shot-by-shot findings

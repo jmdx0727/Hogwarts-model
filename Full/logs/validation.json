@@ -1,0 +1,694 @@
+{
+  "backupBlob": "065f038af1c31f9f89276076c3701847b8c9dd72",
+  "renders": {
+    "Dawn": {
+      "path": "shots/Final/Dawn.png",
+      "sha256": "a8b96ec8a8cd1a3c4f4c24f495ad841f37ac2a92dd46bcb61e4bc230fda774b1",
+      "width": 3840,
+      "height": 2160,
+      "sampleLimit": 32,
+      "frame": 60,
+      "p01_50_99": [
+        63.3,
+        123.1,
+        219.5
+      ],
+      "pctYbelow6": 0.0,
+      "pctYabove249": 0.0
+    },
+    "Dusk": {
+      "path": "shots/Final/Dusk.png",
+      "sha256": "da46d3388a6e6e941861d77badea9f59327209a71fff0e3c1873453cab2ceb62",
+      "width": 3840,
+      "height": 2160,
+      "sampleLimit": 32,
+      "frame": 300,
+      "p01_50_99": [
+        43.4,
+        111.8,
+        219.7
+      ],
+      "pctYbelow6": 0.0,
+      "pctYabove249": 0.0
+    },
+    "Night": {
+      "path": "shots/Final/Night.png",
+      "sha256": "7c1c174cfe2915a2bff723216c6edc3439d089fc5c978bf88fdb8b578b401954",
+      "width": 3840,
+      "height": 2160,
+      "sampleLimit": 32,
+      "frame": 420,
+      "p01_50_99": [
+        21.8,
+        52.9,
+        115.5
+      ],
+      "pctYbelow6": 0.0,
+      "pctYabove249": 0.0
+    },
+    "Day": {
+      "path": "shots/Final/plate_Day.png",
+      "sha256": "0bc72b2ba16c5ca6e1a1612b70730c4ecca42309a0c8d466fa2b679024bd586d",
+      "width": 3840,
+      "height": 2160,
+      "sampleLimit": 32,
+      "frame": 180,
+      "p01_50_99": [
+        59.9,
+        125.0,
+        194.6
+      ],
+      "pctYbelow6": 0.0,
+      "pctYabove249": 0.0
+    },
+    "High": {
+      "path": "shots/Final/plate_High.png",
+      "sha256": "b0f56f1b380c67c70b79637616cd8eb58fa847972116348da262184cbfb42b25",
+      "width": 3840,
+      "height": 2160,
+      "sampleLimit": 32,
+      "frame": 180,
+      "p01_50_99": [
+        71.8,
+        96.0,
+        141.8
+      ],
+      "pctYbelow6": 0.0,
+      "pctYabove249": 0.0
+    },
+    "Left": {
+      "path": "shots/Final/plate_Left.png",
+      "sha256": "326617c22ba10cff2be35af7858b358eb88a6b72e4f0afb441befa25a9c2ef9f",
+      "width": 3840,
+      "height": 2160,
+      "sampleLimit": 32,
+      "frame": 180,
+      "p01_50_99": [
+        35.4,
+        127.9,
+        201.9
+      ],
+      "pctYbelow6": 0.0,
+      "pctYabove249": 0.0
+    },
+    "Rear": {
+      "path": "shots/Final/plate_Rear.png",
+      "sha256": "1a49700b91360a7dfcb570dfef8ee464efd868df8ea6967a3731329f8d81fbfb",
+      "width": 3840,
+      "height": 2160,
+      "sampleLimit": 32,
+      "frame": 180,
+      "p01_50_99": [
+        48.2,
+        128.5,
+        218.9
+      ],
+      "pctYbelow6": 0.0,
+      "pctYabove249": 0.0
+    },
+    "Right": {
+      "path": "shots/Final/plate_Right.png",
+      "sha256": "084a4a0f4ec846799c424f57ba1528644ac412dcb56b1da7e1e2d956411f018c",
+      "width": 3840,
+      "height": 2160,
+      "sampleLimit": 32,
+      "frame": 180,
+      "p01_50_99": [
+        53.7,
+        122.0,
+        203.8
+      ],
+      "pctYbelow6": 0.0,
+      "pctYabove249": 0.0
+    },
+    "Water": {
+      "path": "shots/Final/plate_Water.png",
+      "sha256": "f38ba16e27e0f88490bd0cd6a71b1a9b89fd13feb4d6d40a79396d052c51eefb",
+      "width": 3840,
+      "height": 2160,
+      "sampleLimit": 32,
+      "frame": 180,
+      "p01_50_99": [
+        62.4,
+        138.5,
+        195.7
+      ],
+      "pctYbelow6": 0.0,
+      "pctYabove249": 0.0
+    },
+    "Winter": {
+      "path": "shots/Final/Winter.png",
+      "sha256": "9f9ebe3a8d95829fffd9267ec953aef763429fe77c5b25d2ee3c4220d99b9293",
+      "width": 3840,
+      "height": 2160,
+      "sampleLimit": 32,
+      "frame": 540,
+      "p01_50_99": [
+        65.3,
+        132.1,
+        179.8
+      ],
+      "pctYbelow6": 0.0,
+      "pctYabove249": 0.0
+    },
+    "ArchesN": {
+      "path": "shots/Details/plate_ArchesN.png",
+      "sha256": "a1915e8caadecca84e862be47cbad80485f0532431b278035767cc029afc4eac",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        8.3,
+        49.8,
+        153.6
+      ],
+      "pctYbelow6": 0.15,
+      "pctYabove249": 0.0
+    },
+    "BelfriesN": {
+      "path": "shots/Details/plate_BelfriesN.png",
+      "sha256": "4ca49338eee0389f9d493dfec06cd135b4a6331d4e190714ab9df1387375b0a8",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        4.1,
+        36.7,
+        133.9
+      ],
+      "pctYbelow6": 1.74,
+      "pctYabove249": 0.0
+    },
+    "ClockfaceN": {
+      "path": "shots/Details/plate_ClockfaceN.png",
+      "sha256": "d1df9f74fa3aae3712c93611312f4c5c2704cf9b1f0270e4ca348cb683ee6df4",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        8.6,
+        33.7,
+        80.7
+      ],
+      "pctYbelow6": 0.34,
+      "pctYabove249": 0.0
+    },
+    "CloisterN": {
+      "path": "shots/Details/plate_CloisterN.png",
+      "sha256": "27bf59f3da6823ded499728bc00618380288a3cc385ea27e3e772be9cd94d705",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        3.4,
+        47.1,
+        157.0
+      ],
+      "pctYbelow6": 2.24,
+      "pctYabove249": 0.0
+    },
+    "CrossingN": {
+      "path": "shots/Details/plate_CrossingN.png",
+      "sha256": "225ae233598cc6209116b188b4e56ab63c8965282205e668126e64cd09df28c9",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        10.1,
+        49.9,
+        199.2
+      ],
+      "pctYbelow6": 0.32,
+      "pctYabove249": 0.0
+    },
+    "EntranceN": {
+      "path": "shots/Details/plate_EntranceN.png",
+      "sha256": "1b2c4d91d1231ac350737a76bf1b42533a2bda5988e6ff6a70f0763b5b0704fa",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        5.3,
+        30.2,
+        73.1
+      ],
+      "pctYbelow6": 1.52,
+      "pctYabove249": 0.0
+    },
+    "FrontN": {
+      "path": "shots/Details/plate_FrontN.png",
+      "sha256": "d25da646386135f30b990aafe9c14e0b2ab7b869dbaf3d63e8895b31c0b13893",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        23.3,
+        86.3,
+        159.7
+      ],
+      "pctYbelow6": 0.01,
+      "pctYabove249": 0.0
+    },
+    "GatewayN": {
+      "path": "shots/Details/plate_GatewayN.png",
+      "sha256": "6f8fa916781576bed7bd805ab6bf860eb1fff1ddf9a82e8e025c7734044942c9",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        27.2,
+        117.9,
+        169.9
+      ],
+      "pctYbelow6": 0.02,
+      "pctYabove249": 0.0
+    },
+    "GreatQuadN": {
+      "path": "shots/Details/plate_GreatQuadN.png",
+      "sha256": "8db9e185d7c19c2631c20571a994d894dc5d6546de9d13779d3595539e699cdd",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        5.3,
+        54.4,
+        120.6
+      ],
+      "pctYbelow6": 1.34,
+      "pctYabove249": 0.0
+    },
+    "HallN": {
+      "path": "shots/Details/plate_HallN.png",
+      "sha256": "f4ac193aa0b89ea61e4e63ba37bfcbbed42051e2564c0b585d1af8286ca9e9af",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        15.5,
+        99.3,
+        168.8
+      ],
+      "pctYbelow6": 0.15,
+      "pctYabove249": 0.0
+    },
+    "HospitalN": {
+      "path": "shots/Details/plate_HospitalN.png",
+      "sha256": "90f7e47c8e5054338c3410b08933392a75c2565ccc514b2d71e8a4671e94f570",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        5.9,
+        100.5,
+        178.4
+      ],
+      "pctYbelow6": 1.03,
+      "pctYabove249": 0.0
+    },
+    "HothouseN": {
+      "path": "shots/Details/plate_HothouseN.png",
+      "sha256": "83c29de5e9196f6795dbc3cbbb1fa5bc84f87bf13e60ad725fc02b844c9cc72b",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        12.0,
+        47.1,
+        126.7
+      ],
+      "pctYbelow6": 0.22,
+      "pctYabove249": 0.0
+    },
+    "LandingN": {
+      "path": "shots/Details/plate_LandingN.png",
+      "sha256": "9d5cdd20c65916de8f639135347548e020c58b4fe7e19bea9cedb29531c51a7a",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        3.4,
+        34.2,
+        100.9
+      ],
+      "pctYbelow6": 2.09,
+      "pctYabove249": 0.0
+    },
+    "LibraryN": {
+      "path": "shots/Details/plate_LibraryN.png",
+      "sha256": "fa4f9ff76dcb7d6048af5ac2e75bbbceb79539b2d704c0a7c19d81aa428b6a03",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        4.1,
+        28.8,
+        67.7
+      ],
+      "pctYbelow6": 1.5,
+      "pctYabove249": 0.0
+    },
+    "LinkN": {
+      "path": "shots/Details/plate_LinkN.png",
+      "sha256": "9a417d1da1611390d126300dc42654dfb70b1e107247c3c88c515b77f181cf92",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        3.1,
+        49.3,
+        160.2
+      ],
+      "pctYbelow6": 8.24,
+      "pctYabove249": 0.0
+    },
+    "LodgeN": {
+      "path": "shots/Details/plate_LodgeN.png",
+      "sha256": "34cbc34c575095a7600bdf2bca5e7adae2672da4cc4b54c47994c2476552eb18",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        0.0,
+        26.3,
+        117.1
+      ],
+      "pctYbelow6": 12.12,
+      "pctYabove249": 0.0
+    },
+    "NaveN": {
+      "path": "shots/Details/plate_NaveN.png",
+      "sha256": "88cfa7dfe2d643bcd8b5db1fb84e2e5be67b286e4c12cd0bbad009abab4a064e",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        18.3,
+        46.4,
+        113.6
+      ],
+      "pctYbelow6": 0.02,
+      "pctYabove249": 0.0
+    },
+    "ObservatoryN": {
+      "path": "shots/Details/plate_ObservatoryN.png",
+      "sha256": "2e80bfd3aa2c425b6388f6a652b85d827d100057573b3a3ca8f567160f15d2c7",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        20.6,
+        121.4,
+        196.6
+      ],
+      "pctYbelow6": 0.06,
+      "pctYabove249": 0.0
+    },
+    "OwlsN": {
+      "path": "shots/Details/plate_OwlsN.png",
+      "sha256": "afbf75a421c04c1a6ce761757b946ccf4729bd83a2a648669663a6b00b839dad",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        12.0,
+        60.0,
+        164.3
+      ],
+      "pctYbelow6": 0.22,
+      "pctYabove249": 0.0
+    },
+    "PitchN": {
+      "path": "shots/Details/plate_PitchN.png",
+      "sha256": "d42268942a3c1fa7e75e0b05b375981d36ac2a428d2c7363757215937b3207c1",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        5.9,
+        59.5,
+        155.2
+      ],
+      "pctYbelow6": 1.02,
+      "pctYabove249": 0.0
+    },
+    "RavineN": {
+      "path": "shots/Details/plate_RavineN.png",
+      "sha256": "c370713107de2f376eaf66f1c3568d1d8cc9e2c9f399a403adc5205f0279b133",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        10.3,
+        76.8,
+        148.1
+      ],
+      "pctYbelow6": 0.13,
+      "pctYabove249": 0.0
+    },
+    "StairN": {
+      "path": "shots/Details/plate_StairN.png",
+      "sha256": "635ae9ea8df26b7ce6db7173e0363025761aad26f0803cfbbc6d67fa635537f7",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        18.2,
+        66.3,
+        179.4
+      ],
+      "pctYbelow6": 0.0,
+      "pctYabove249": 0.0
+    },
+    "StepsideN": {
+      "path": "shots/Details/plate_StepsideN.png",
+      "sha256": "c90106cf52b987412341d14831f77232b15725947b298c423f692519bef032c5",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        16.1,
+        49.1,
+        158.9
+      ],
+      "pctYbelow6": 0.0,
+      "pctYabove249": 0.0
+    },
+    "StoneN": {
+      "path": "shots/Details/plate_StoneN.png",
+      "sha256": "9b9468174dd23d541ece4485dbeebe352251be7e79bb55efd8c1c7aa082f9742",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        1.0,
+        20.3,
+        82.0
+      ],
+      "pctYbelow6": 16.84,
+      "pctYabove249": 0.0
+    },
+    "TrainN": {
+      "path": "shots/Details/plate_TrainN.png",
+      "sha256": "5601a187afbf70a197f58b4e09261bd93eb9518d5bc93718192f91c17602acf1",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        5.1,
+        31.5,
+        131.5
+      ],
+      "pctYbelow6": 1.22,
+      "pctYabove249": 0.0
+    },
+    "TrestleN": {
+      "path": "shots/Details/plate_TrestleN.png",
+      "sha256": "9a6e3d0ad68c4a25033bd60dbc658a777cca64ce1d6b4485b99dc0c152751d44",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        2.6,
+        80.2,
+        195.8
+      ],
+      "pctYbelow6": 7.97,
+      "pctYabove249": 0.0
+    },
+    "TurretsN": {
+      "path": "shots/Details/plate_TurretsN.png",
+      "sha256": "4e5dcbc446e0bb9a62642ed2c78bbb96ab9ecc7ef1d37ec553470a25e8f2995a",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        20.1,
+        108.2,
+        160.0
+      ],
+      "pctYbelow6": 0.03,
+      "pctYabove249": 0.0
+    },
+    "WestN": {
+      "path": "shots/Details/plate_WestN.png",
+      "sha256": "917e331ed12be57417b4b8353ddf34b9799a85e38c21b0ccae9d61bc068eaedc",
+      "width": 1920,
+      "height": 1080,
+      "sampleLimit": 20,
+      "frame": 180,
+      "p01_50_99": [
+        10.5,
+        32.9,
+        66.9
+      ],
+      "pctYbelow6": 0.14,
+      "pctYabove249": 0.0
+    }
+  },
+  "masterSHA256": {
+    "Hogwarts_Full_ArtMaster_R11.blend": "16db8fa3ba3716623baa47feba55e95ec9587b144ceeab5ae61ec440168d3c37",
+    "Hogwarts_Full_ArtMaster_R12.blend": "5fcd6b41fddc78b029101313b1f457f21fb5a492104660f5d498948fdf38ceb0",
+    "Hogwarts_Full_ArtMaster_R13.blend": "c26497dd6fd17b083506edbb3ed11665a5a1cd60b9c87ef87697873590498ac3",
+    "Hogwarts_Full_ArtMaster_R14.blend": "1b762a4baaf2deec166e45512a8ffaff2bfdb5670f43dc91d084bf9df25cd538",
+    "Hogwarts_Full_ArtMaster_R15.blend": "eedacfc4b72c13a9a0d3797034be4ff99b64abaebc6b84d365b09375b2cb58ae",
+    "Hogwarts_Full_ArtMaster_R16.blend": "83c52afb72330a2c018f957bdf04b40eccd1df63db8ca2bb24d72e1517f667bc",
+    "Hogwarts_Full_ArtMaster_R16_Landing.blend": "127e7769a32ad58b668aef00e9a9d169fdebd434a6900f90ab6137bf7ec7a9c4",
+    "Hogwarts_Full_ArtMaster_R16_UV.blend": "767e34d49790c264e1db1645078a68a8385eb829e1887d113a9eecb1b846cf04"
+  },
+  "counts": {
+    "A11": 6,
+    "A12": 6,
+    "A13": 6,
+    "A14": 6,
+    "A15": 84,
+    "A16": 10,
+    "B11": 9,
+    "B12": 6,
+    "B13": 12,
+    "B14": 12,
+    "B15": 19,
+    "B16": 15,
+    "C16": 9,
+    "D16": 10,
+    "Details": 28,
+    "Final": 10,
+    "Landing": 4,
+    "Landing4K": 3,
+    "start": 5
+  },
+  "control": {
+    "Lake": {
+      "lens": 40.0,
+      "maxMatrixDelta": 0.0
+    },
+    "Cross": {
+      "lens": 42.0,
+      "maxMatrixDelta": 0.0
+    },
+    "Astro": {
+      "lens": 45.0,
+      "maxMatrixDelta": 0.0
+    },
+    "Gate": {
+      "lens": 55.0,
+      "maxMatrixDelta": 0.0
+    },
+    "Roofwalk": {
+      "lens": 67.0,
+      "maxMatrixDelta": 0.0
+    }
+  },
+  "comparisons": {
+    "11 AB": [
+      "Astro",
+      "Roofwalk",
+      "Cross",
+      "Gate",
+      "North",
+      "Lake"
+    ],
+    "12 AB": [
+      "Inside",
+      "Books",
+      "Ward",
+      "Clock"
+    ],
+    "13 AB": [
+      "Timber",
+      "Bridge",
+      "Glass",
+      "Owl",
+      "Steps"
+    ],
+    "14 AB": [
+      "Firth",
+      "Gorge",
+      "Steps",
+      "BridgeWide",
+      "Backbank",
+      "NorthSea"
+    ],
+    "15 AB": [
+      "FrontM",
+      "LibraryN",
+      "StoneM",
+      "StoneN",
+      "LinkM",
+      "LinkN",
+      "PitchM"
+    ],
+    "16 CD": [
+      "Day",
+      "Lake",
+      "Water",
+      "Right",
+      "Steps"
+    ]
+  },
+  "gpu": "[('NVIDIA GeForce RTX 4060 Laptop GPU', 'OPTIX')]",
+  "landing": {
+    "StepsideN": {
+      "file": "shots\\Landing4K\\plate_StepsideN.png",
+      "sha256": "ce9dcd7918a84969cbede8d4ea66fee34b8650e67b38576a441a8b34e0037008",
+      "compared": "Details"
+    },
+    "StairTurn": {
+      "file": "shots\\Landing4K\\plate_StairTurn.png",
+      "sha256": "758610e6bb29a8f251f5a9334ff5b9bc557b6de336e3d7b95fe64a62f4f79942",
+      "compared": "Landing"
+    },
+    "Day": {
+      "file": "shots\\Landing4K\\plate_Day.png",
+      "sha256": "4f6bced9cecb3603b0efbff847a5382d15170a6ab429350cdc157cbdb07d8083",
+      "compared": "Final"
+    }
+  },
+  "photoCount": 260
+}
